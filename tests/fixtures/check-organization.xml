@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<OrganizationData xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Version>1</Version>
+  <Units>
+    <Unit><Id>1</Id><Name>Контрольная организация</Name><Kind>Organization</Kind><ParentId xsi:nil="true" /></Unit>
+    <Unit><Id>2</Id><Name>Техническое направление</Name><Kind>Direction</Kind><ParentId>1</ParentId></Unit>
+    <Unit><Id>3</Id><Name>Финансовое направление</Name><Kind>Direction</Kind><ParentId>1</ParentId></Unit>
+    <Unit><Id>4</Id><Name>Разработка</Name><Kind>Department</Kind><ParentId>2</ParentId></Unit>
+    <Unit><Id>5</Id><Name>Бухгалтерия</Name><Kind>Department</Kind><ParentId>3</ParentId></Unit>
+    <Unit><Id>6</Id><Name>Отдел кадров</Name><Kind>HumanResources</Kind><ParentId>1</ParentId></Unit>
+  </Units>
+  <Employees>
+    <Employee><Id>101</Id><FullName>Алексей Волков</FullName><BirthDate>1980-01-01</BirthDate><Phone>+7 900 111-01-01</Phone><Email>alexey@example.org</Email></Employee>
+    <Employee><Id>102</Id><FullName>Борис Орлов</FullName><BirthDate>1982-02-02</BirthDate><Phone>+7 900 111-01-02</Phone><Email>boris@example.org</Email></Employee>
+    <Employee><Id>103</Id><FullName>Виктор Соколов</FullName><BirthDate>1983-03-03</BirthDate><Phone>+7 900 111-01-03</Phone><Email>viktor@example.org</Email></Employee>
+    <Employee><Id>104</Id><FullName>Галина Смирнова</FullName><BirthDate>1985-04-04</BirthDate><Phone>+7 900 111-01-04</Phone><Email>galina@example.org</Email></Employee>
+    <Employee><Id>105</Id><FullName>Дмитрий Котов</FullName><BirthDate>1986-05-05</BirthDate><Phone>+7 900 111-01-05</Phone><Email>dmitry@example.org</Email></Employee>
+    <Employee><Id>106</Id><FullName>Елена Кузнецова</FullName><BirthDate>1987-06-06</BirthDate><Phone>+7 900 111-01-06</Phone><Email>elena@example.org</Email></Employee>
+    <Employee><Id>107</Id><FullName>Жанна Иванова</FullName><BirthDate>1998-07-07</BirthDate><Phone>+7 900 111-01-07</Phone><Email>zhanna@example.org</Email></Employee>
+    <Employee><Id>108</Id><FullName>Зоя Петрова</FullName><BirthDate>2000-08-08</BirthDate><Phone>+7 900 111-01-08</Phone><Email>zoya@example.org</Email></Employee>
+    <Employee><Id>109</Id><FullName>Ирина Белова</FullName><BirthDate>1995-09-09</BirthDate><Phone>+7 900 111-01-09</Phone><Email>irina@example.org</Email></Employee>
+  </Employees>
+  <Positions>
+    <StaffPosition><Id>10</Id><UnitId>1</UnitId><Title>Генеральный директор</Title><IsManager>true</IsManager><Capacity>1</Capacity><Salary>150000</Salary></StaffPosition>
+    <StaffPosition><Id>20</Id><UnitId>2</UnitId><Title>Технический директор</Title><IsManager>true</IsManager><Capacity>1</Capacity><Salary>110000</Salary></StaffPosition>
+    <StaffPosition><Id>30</Id><UnitId>3</UnitId><Title>Финансовый директор</Title><IsManager>true</IsManager><Capacity>1</Capacity><Salary>100000</Salary></StaffPosition>
+    <StaffPosition><Id>40</Id><UnitId>4</UnitId><Title>Начальник разработки</Title><IsManager>true</IsManager><Capacity>1</Capacity><Salary>90000</Salary></StaffPosition>
+    <StaffPosition><Id>41</Id><UnitId>4</UnitId><Title>Разработчик</Title><IsManager>false</IsManager><Capacity>1.5</Capacity><Salary>64000</Salary></StaffPosition>
+    <StaffPosition><Id>50</Id><UnitId>5</UnitId><Title>Главный бухгалтер</Title><IsManager>true</IsManager><Capacity>1</Capacity><Salary>80000</Salary></StaffPosition>
+    <StaffPosition><Id>51</Id><UnitId>5</UnitId><Title>Бухгалтер</Title><IsManager>false</IsManager><Capacity>1</Capacity><Salary>52000</Salary></StaffPosition>
+    <StaffPosition><Id>60</Id><UnitId>6</UnitId><Title>Начальник отдела кадров</Title><IsManager>true</IsManager><Capacity>1</Capacity><Salary>60000</Salary></StaffPosition>
+    <StaffPosition><Id>61</Id><UnitId>6</UnitId><Title>Кадровик</Title><IsManager>false</IsManager><Capacity>1</Capacity><Salary>40000</Salary></StaffPosition>
+  </Positions>
+  <Assignments>
+    <Assignment><Id>1001</Id><EmployeeId>101</EmployeeId><PositionId>10</PositionId><Fraction>1</Fraction><StartDate>2020-01-01</StartDate><EndDate xsi:nil="true" /></Assignment>
+    <Assignment><Id>1002</Id><EmployeeId>102</EmployeeId><PositionId>20</PositionId><Fraction>1</Fraction><StartDate>2020-01-01</StartDate><EndDate xsi:nil="true" /></Assignment>
+    <Assignment><Id>1003</Id><EmployeeId>103</EmployeeId><PositionId>30</PositionId><Fraction>1</Fraction><StartDate>2020-01-01</StartDate><EndDate xsi:nil="true" /></Assignment>
+    <Assignment><Id>1004</Id><EmployeeId>104</EmployeeId><PositionId>40</PositionId><Fraction>1</Fraction><StartDate>2020-01-01</StartDate><EndDate xsi:nil="true" /></Assignment>
+    <Assignment><Id>1005</Id><EmployeeId>105</EmployeeId><PositionId>50</PositionId><Fraction>1</Fraction><StartDate>2020-01-01</StartDate><EndDate xsi:nil="true" /></Assignment>
+    <Assignment><Id>1006</Id><EmployeeId>106</EmployeeId><PositionId>60</PositionId><Fraction>1</Fraction><StartDate>2020-01-01</StartDate><EndDate xsi:nil="true" /></Assignment>
+    <Assignment><Id>1007</Id><EmployeeId>107</EmployeeId><PositionId>41</PositionId><Fraction>1</Fraction><StartDate>2020-01-01</StartDate><EndDate xsi:nil="true" /></Assignment>
+    <Assignment><Id>1008</Id><EmployeeId>108</EmployeeId><PositionId>41</PositionId><Fraction>0.5</Fraction><StartDate>2020-01-01</StartDate><EndDate xsi:nil="true" /></Assignment>
+    <Assignment><Id>1009</Id><EmployeeId>107</EmployeeId><PositionId>61</PositionId><Fraction>0.25</Fraction><StartDate>2020-01-01</StartDate><EndDate xsi:nil="true" /></Assignment>
+    <Assignment><Id>1010</Id><EmployeeId>109</EmployeeId><PositionId>51</PositionId><Fraction>1</Fraction><StartDate>2020-01-01</StartDate><EndDate xsi:nil="true" /></Assignment>
+  </Assignments>
+</OrganizationData>

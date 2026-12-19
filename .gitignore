@@ -1,0 +1,27 @@
+**/bin/
+**/obj/
+*.db
+*.db-shm
+*.db-wal
+*.db-journal
+.env
+.env.*
+!.env.example
+.idea/
+.vs/
+.tmp/
+*.log
+
+# Локальные служебные файлы и планы разработки
+.codex/
+.agents/
+.chatgpt/
+.gpt/
+.aws/
+.planning/
+.superpowers/
+docs/superpowers/
+AGENTS.md
+CODEX.md
+CHATGPT.md
+SKILL.md
